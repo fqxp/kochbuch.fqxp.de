@@ -5,8 +5,7 @@ tags: vegetarisch
 ---
 
 - 250 g Weizenmehl
-- 1 Messerspitze
-- 1 Pkg. Backpulver
+- 1 Messerspitze Backpulver
 
 mischen, auf eine Tischplatte sieben, in die Mitte eine Vertiefung
 eindrücken.
